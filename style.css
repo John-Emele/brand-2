@@ -4,10 +4,14 @@
     background-size: contain;
     background-position: center; */
 }
+
 .hide{
     display: none;
 }
 
+.toggle {
+    font-family:"cooper black" ;
+}
 .Nav-2{
     display:flex;
     background-color: white;
@@ -34,9 +38,7 @@
     font-family: 'cooper black' ;
 }
 
-.list{
-    font-family: "calibri";
-}
+
 
 .drop-bar{
     background-color: #f1f1f1;

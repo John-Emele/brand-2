@@ -1,16 +1,16 @@
-document.getElementById("image-1").addEventListener("mouseover", (() => {
-   document.getElementById("image-1").src ="images/23.png";
-}));
-document.getElementById("image-1").addEventListener("mouseleave", (() => {
-   document.getElementById("image-1").src ="images/18.png";
-}));
+// document.getElementById("image-1").addEventListener("mouseover", (() => {
+//    document.getElementById("image-1").src ="images/23.png";
+// }));
+// document.getElementById("image-1").addEventListener("mouseleave", (() => {
+//    document.getElementById("image-1").src ="images/18.png";
+// }));
 
-document.getElementById("image-2").addEventListener("mouseover", (() => {
-   document.getElementById("image-2").src ="images/22.png";
-}));
-document.getElementById("image-2").addEventListener("mouseleave", (() => {
-   document.getElementById("image-2").src ="images/21.png";
-}));
+// document.getElementById("image-2").addEventListener("mouseover", (() => {
+//    document.getElementById("image-2").src ="images/22.png";
+// }));
+// document.getElementById("image-2").addEventListener("mouseleave", (() => {
+//    document.getElementById("image-2").src ="images/21.png";
+// }));
 
 let W = document.getElementById("WHITE");
 let B_1 = document.getElementById("BLACK-1");
